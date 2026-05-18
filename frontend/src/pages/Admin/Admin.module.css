@@ -1,0 +1,47 @@
+.adminContainer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.title {
+    color: #2d3748;
+    margin-bottom: 20px;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.th, .td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+.th {
+    background-color: #edf2f7;
+    color: #4a5568;
+    font-weight: 600;
+}
+.releaseBtn {
+    padding: 8px 14px;
+    background-color: #e53e3e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.releaseBtn:hover {
+    background-color: #c53030;
+}
+.statusFree {
+    color: #38a169;
+    font-weight: 600;
+}
+.statusBusy {
+    color: #e53e3e;
+    font-weight: 600;
+}

@@ -1,0 +1,73 @@
+.card {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px;
+    width: 280px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    display: inline-block;
+    vertical-align: top;
+    background-color: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.zoneName {
+    margin: 0 0 12px 0;
+    color: #1a202c;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.infoText {
+    margin: 6px 0;
+    color: #4a5568;
+    font-size: 0.95rem;
+}
+
+.statusBadge {
+    margin: 14px 0;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: inline-block;
+}
+
+.statusAvailable {
+    background-color: #c6f6d5;
+    color: #22543d;
+}
+
+.statusBusy {
+    background-color: #fed7d7;
+    color: #742a2a;
+}
+
+.bookButton {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #48bb78;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+.bookButton:hover {
+    background-color: #38a169;
+}
+
+.bookButtonDisabled {
+    background-color: #cbd5e0;
+    color: #718096;
+    cursor: not-allowed;
+}

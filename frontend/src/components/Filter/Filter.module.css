@@ -1,0 +1,45 @@
+.filterContainer {
+    margin: 24px 0;
+    text-align: center;
+}
+
+.title {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: #2c3e50;
+    margin-bottom: 16px;
+    font-size: 1.2rem;
+}
+
+.buttonGroup {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.sportButton {
+    padding: 10px 24px;
+    border-radius: 24px;
+    border: 2px solid #3498db;
+    background-color: #ffffff;
+    color: #3498db;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.sportButton:hover {
+    background-color: #e8f4fd;
+    transform: translateY(-1px);
+}
+
+.activeButton {
+    background-color: #3498db;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.activeButton:hover {
+    background-color: #2980b9;
+}
